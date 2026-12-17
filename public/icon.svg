@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="36" y1="36" x2="476" y2="476" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="60%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#6D28D9" />
+    </linearGradient>
+    <linearGradient id="foldGrad" x1="308" y1="92" x2="386" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DDD6FE" />
+      <stop offset="100%" stop-color="#C4B5FD" />
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#bgGrad)" />
+  <path d="M138 92C138 80.9543 146.954 72 158 72H302L394 164V410C394 421.046 385.046 430 374 430H158C146.954 430 138 421.046 138 410V92Z" fill="#FFFFFF" />
+  <path d="M302 72L394 164H322C310.954 164 302 155.046 302 144V72Z" fill="url(#foldGrad)" />
+  <rect x="176" y="148" width="96" height="14" rx="7" fill="#DBEAFE" />
+  <rect x="176" y="176" width="160" height="14" rx="7" fill="#E0E7FF" />
+  <path d="M174 232L210 356H234L266 266L298 356H322L358 232H330L308 316L278 232H254L224 316L202 232H174Z" fill="url(#bgGrad)" />
+</svg>

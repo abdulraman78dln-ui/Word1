@@ -1,0 +1,6 @@
+{
+  "name": "Idrishis Word",
+  "description": "Create. Edit. Format. Anywhere. A professional, offline-ready word processor and document workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
